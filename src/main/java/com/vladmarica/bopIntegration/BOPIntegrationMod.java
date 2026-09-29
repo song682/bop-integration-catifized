@@ -16,7 +16,8 @@ import java.io.File;
         name = Tags.MODNAME,
         version = Tags.VERSION,
         dependencies = "required-after:BiomesOPlenty;required-after:catframe@[0.5.0,)",
-        acceptedMinecraftVersions = "[1.7.10]")
+        acceptedMinecraftVersions = "[1.7.10]"
+)
 public class BOPIntegrationMod {
 
     /** Sided proxy holding the mod logic: {@link CommonProxy} on the server, ClientProxy on the client. */
