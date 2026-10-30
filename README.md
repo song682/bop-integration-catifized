@@ -41,9 +41,9 @@ Every change can be enabled or disabled in the config file.
 
 ## **Optional**
 
-* [Thuamcraft](https://www.curseforge.com/minecraft/mc-mods/thaumcraft)
+* [Thaumcraft](https://www.curseforge.com/minecraft/mc-mods/thaumcraft)
 * [IndustrialCraft2](https://www.curseforge.com/minecraft/mc-mods/industrial-craft)
-* [Hardcore Ender Expansuion](https://modrinth.com/mod/hardcore-ender-expansion)
+* [Hardcore Ender Expansion](https://modrinth.com/mod/hardcore-ender-expansion)
 
 ---
 

@@ -1,4 +1,4 @@
-package com.vladmarica.bopIntegration.thaumcraft;
+package com.vladmarica.bopIntegration.content.thaumcraft;
 
 import biomesoplenty.api.biome.BOPBiome;
 import com.vladmarica.bopIntegration.BOPIntegrationMod;

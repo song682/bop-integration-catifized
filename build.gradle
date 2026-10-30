@@ -7,7 +7,7 @@ buildscript {
         }
         maven {
             name = "forge"
-            url = "https://files.minecraftforge.net/maven"
+            url = "https://maven.minecraftforge.net"
         }
         maven {
             name = "sonatype"
@@ -103,7 +103,7 @@ dependencies {
     compileOnly "maven.modrinth:etfuturum:2.6.2"
 
     implementation fileTree(dir: 'lib', includes: ['*.jar'])
-    implementation "com.github.song682:CatFrame:v0.9.0"
+    implementation "com.github.song682:CatFrame:${project.cf_version}"
 }
 
 def dependenciesList = []

@@ -28,7 +28,7 @@ public class BOPIntegrationsMixinPlugin implements IMixinConfigPlugin {
     public void acceptTargets(Set<String> myTargets, Set<String> otherTargets) {}
 
     /**
-     * Selects the regular mixins from {@link Mixins.NormalMixins} when this config is loaded:
+     * Selects the regular mixins from {@link Mixins} when this config is loaded:
      * the GTNHMixins builder resolves the load-time state (physical side and {@code applyIf}
      * conditions) and returns only the mixin classes valid for this run.
      */
