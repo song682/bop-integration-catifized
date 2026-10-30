@@ -29,6 +29,10 @@ Every change can be enabled or disabled in the config file.
     * The former Industrialcraft 2 integration module is removed between 1.0.1 to 1.0.6 for the reason that can't be compatible in the modern 1.7.10 mixins environment. After 1.1.0 the fuction of fixing the spawning behavior of Rubber Trees, no more hundreds of floating Rubber Trees in marsh biomes. (disabled by default)
 * HardcoreEnder Expansion
     * Replacing of Glowstone blocks in the Dungeon Tower with Celestial Crystals.
+* Honey Mechanics
+    * Honey Blocks melt into Liquid Honey when placed above a hot block (configurable hot block list, e.g. lava and fire).
+    * Cauldrons standing on a hot block can melt Honey Blocks into liquid honey, which is collected into Honey Jars using an Empty Jar.
+    * Crystallization: world Liquid Honey exposed to air slowly turns back into Honey Blocks; liquid honey in a cauldron crystallizes into a solid honey block once its heat source is removed (faster when open to air, slower when covered) and melts back into liquid when heated again. Nether honey never crystallizes from overheating.
 
 ---
 
