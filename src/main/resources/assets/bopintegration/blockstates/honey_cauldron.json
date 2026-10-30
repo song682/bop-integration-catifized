@@ -1,8 +1,11 @@
 {
-  "variants": {
-    "level=0": { "model": "minecraft:block/cauldron_empty" },
-    "level=1": { "model": "bopintegration:block/honey_cauldron_level1" },
-    "level=2": { "model": "bopintegration:block/honey_cauldron_level2" },
-    "level=3": { "model": "bopintegration:block/honey_cauldron_full" }
-  }
+    "variants": {
+        "level=0,solid=false": { "model": "minecraft:block/cauldron_empty" },
+        "level=1,solid=false": { "model": "bopintegration:block/honey_cauldron_level1" },
+        "level=2,solid=false": { "model": "bopintegration:block/honey_cauldron_level2" },
+        "level=3,solid=false": { "model": "bopintegration:block/honey_cauldron_full" },
+        "level=1,solid=true": { "model": "bopintegration:block/honey_cauldron_honey_block_level1" },
+        "level=2,solid=true": { "model": "bopintegration:block/honey_cauldron_honey_block_level2" },
+        "level=3,solid=true": { "model": "bopintegration:block/honey_cauldron_honey_block_full" }
+    }
 }

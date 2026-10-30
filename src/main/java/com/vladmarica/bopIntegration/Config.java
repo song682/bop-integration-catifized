@@ -34,7 +34,8 @@ public class Config {
     public String[] hotBlocksList;
     public int honeyMeltInterval;
     public int crystallizeExposureTime;
-    public int crystallizeHotTime;
+    public int cauldronCrystallizeOpenTime;
+    public int cauldronCrystallizeCoveredTime;
 
     public Config(File file) {
         configurationFile = new Configuration(file);
@@ -71,12 +72,13 @@ public class Config {
         // -------- 蜂蜜机制选项 --------
         honeyEnabled = configurationFile.getBoolean("honeyEnabled", "Honey", true, "Master switch for all honey mechanics.");
         honeyMeltEnabled = configurationFile.getBoolean("honeyMeltEnabled", "Honey", true, "When enabled, Honey Blocks above hot blocks melt into Liquid Honey.");
-        honeyCrystallizeEnabled = configurationFile.getBoolean("honeyCrystallizeEnabled", "Honey", true, "When enabled, Liquid Honey exposed to air or on hot blocks will crystallize into Honey Blocks over time.");
+        honeyCrystallizeEnabled = configurationFile.getBoolean("honeyCrystallizeEnabled", "Honey", true, "When enabled, Liquid Honey exposed to air crystallizes into Honey Blocks, and liquid honey in a cauldron crystallizes once its heat source is removed.");
         honeyCauldronEnabled = configurationFile.getBoolean("honeyCauldronEnabled", "Honey", true, "When enabled, cauldrons on hot blocks can melt honey blocks and allow jar collection.");
         hotBlocksList = configurationFile.getStringList("hotBlocksList", "Honey", new String[]{"minecraft:lava", "minecraft:flowing_lava", "minecraft:fire"}, "List of block registry names that count as hot blocks (e.g. minecraft:lava, minecraft:fire).");
         honeyMeltInterval = configurationFile.getInt("honeyMeltInterval", "Honey", 20, 1, 200, "Ticks between honey block→liquid honey checks (20 ticks = 1 second).");
-        crystallizeExposureTime = configurationFile.getInt("crystallizeExposureTime", "Honey", 600, 20, 72000, "Ticks of air exposure before Liquid Honey crystallizes into a Honey Block (600 = 30 seconds).");
-        crystallizeHotTime = configurationFile.getInt("crystallizeHotTime", "Honey", 1200, 20, 72000, "Ticks on a hot block before Liquid Honey crystallizes into a Honey Block (1200 = 60 seconds).");
+        crystallizeExposureTime = configurationFile.getInt("crystallizeExposureTime", "Honey", 600, 20, 72000, "Ticks of air exposure before Liquid Honey (in the world) crystallizes into a Honey Block (600 = 30 seconds).");
+        cauldronCrystallizeOpenTime = configurationFile.getInt("cauldronCrystallizeOpenTime", "Honey", 600, 20, 72000, "Ticks before liquid honey in an open-top cauldron with no heat below crystallizes into a honey block (600 = 30 seconds).");
+        cauldronCrystallizeCoveredTime = configurationFile.getInt("cauldronCrystallizeCoveredTime", "Honey", 1800, 20, 72000, "Ticks before liquid honey in a covered cauldron with no heat below crystallizes into a honey block; slower than open-top (1800 = 90 seconds).");
     }
 
     public void saveConfigurationFile() {

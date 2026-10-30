@@ -15,7 +15,7 @@ import java.util.Map;
  * 蜂蜜炼药锅 - 继承 BlockCauldron 获得碰撞箱/边界行为，
  * 通过实现 IBlockStateProvider 让 CatFrame 负责模型渲染（蜂蜜液体纹理）。
  *
- * 元数据 0-3 表示蜂蜜液位（与 BlockCauldron 一致）。
+ * 元数据低 3 位（0-3）表示蜂蜜液位，第 3 位（0x8）标记锅内蜂蜜是否已晶化为固态蜂蜜块。
  * 所有玩家的交互（填充/收集）均由 EventHoneyMechanics 的 PlayerInteractEvent 处理，
  * 因此重写 onBlockActivated 返回 false 以阻止原版水的交互。
  */
@@ -40,7 +40,8 @@ public class BlockHoneyCauldron extends BlockCauldron implements IBlockStateProv
     @Override
     public Map<String, String> getStateProperties(IBlockAccess world, int x, int y, int z, int metadata) {
         Map<String, String> props = new HashMap<>();
-        props.put("level", String.valueOf(metadata));
+        props.put("level", String.valueOf(metadata & 7));
+        props.put("solid", String.valueOf((metadata & 8) != 0));
         return props;
     }
 
