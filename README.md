@@ -32,7 +32,7 @@ Every change can be enabled or disabled in the config file.
 * Honey Mechanics
     * Honey Blocks melt into Liquid Honey when placed above a hot block (configurable hot block list, e.g. lava and fire).
     * Cauldrons standing on a hot block can melt Honey Blocks into liquid honey, which is collected into Honey Jars using an Empty Jar.
-    * Crystallization: world Liquid Honey exposed to air slowly turns back into Honey Blocks; liquid honey in a cauldron crystallizes into a solid honey block once its heat source is removed (faster when open to air, slower when covered) and melts back into liquid when heated again. Nether honey never crystallizes from overheating.
+    * Crystallization: world Liquid Honey exposed to air slowly turns back into Honey Blocks; liquid honey in a cauldron crystallizes into a solid honey block once its heat source is removed (faster when open to air, slower when covered) and melts back into liquid when heated again.
 
 ---
 
