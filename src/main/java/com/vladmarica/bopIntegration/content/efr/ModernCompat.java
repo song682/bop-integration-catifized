@@ -47,6 +47,4 @@ public class ModernCompat {
                 BOPCItems.food
         ), 30);
     }
-
-
 }
