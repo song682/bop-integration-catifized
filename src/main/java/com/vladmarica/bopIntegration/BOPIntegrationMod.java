@@ -20,7 +20,6 @@ import java.io.File;
 )
 public class BOPIntegrationMod {
 
-    /** Sided proxy holding the mod logic: {@link CommonProxy} on the server, ClientProxy on the client. */
     @SidedProxy(
             clientSide = "com.vladmarica.bopIntegration.proxy.ClientProxy",
             serverSide = "com.vladmarica.bopIntegration.proxy.CommonProxy"

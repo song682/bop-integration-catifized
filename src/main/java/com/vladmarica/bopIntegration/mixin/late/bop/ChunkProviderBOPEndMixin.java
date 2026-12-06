@@ -26,7 +26,7 @@ public class ChunkProviderBOPEndMixin {
 
     private WorldGenerator bopCrystalGenerator = new WorldGenCrystals();
 
-    @Inject(method = "populate", at = @At("TAIL"))
+    @Inject(method = "func_73153_a", at = @At("TAIL"), remap = false)
     private void onPopulateEnd(IChunkProvider ichunkprovider, int chunkX, int chunkZ, CallbackInfo ci) {
         com.vladmarica.bopIntegration.Config cfg = BOPIntegrationMod.config;
         Random random = this.rand;

@@ -19,7 +19,7 @@ import java.util.Random;
 @Mixin(WorldGenRubTree.class)
 public class WorldGenRubTreeMixin {
 
-    @Inject(method = "generate", at = @At("HEAD"), cancellable = true)
+    @Inject(method = "func_76484_a", at = @At("HEAD"), cancellable = true, remap = false)
     private void checkBiomeForGeneration(World world, Random random, int x, int y, int z, CallbackInfoReturnable<Boolean> ci) {
         if (!BOPIntegrationMod.config.fixIC2RubberTrees) {
             return;
