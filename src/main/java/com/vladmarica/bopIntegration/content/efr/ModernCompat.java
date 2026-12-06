@@ -1,6 +1,8 @@
 package com.vladmarica.bopIntegration.content.efr;
 
 import biomesoplenty.api.content.BOPCBlocks;
+import biomesoplenty.api.content.BOPCItems;
+import com.vladmarica.bopIntegration.BOPIntegrationMod;
 import ganymedes01.etfuturum.api.BeePlantRegistry;
 import ganymedes01.etfuturum.api.CompostingRegistry;
 import net.minecraftforge.oredict.OreDictionary;
@@ -11,8 +13,8 @@ public class ModernCompat {
 
     public static ModernCompat INSTANCE = new ModernCompat();
     public static void init() {
-        INSTANCE.setBeeAffectedWith();
-        INSTANCE.registerBopLeavesAsCompostable();
+        if (BOPIntegrationMod.config.beeAffectedWithBOPFlowers) INSTANCE.setBeeAffectedWith();
+        //if (BOPIntegrationMod.config.composableBOPThing)INSTANCE.registerBopLeavesAsCompostable();
     }
     /**
      * Registers BOP's flower blocks with Et Futurum's bee pollination registry.
@@ -35,7 +37,14 @@ public class ModernCompat {
                 BOPCBlocks.leaves3,
                 BOPCBlocks.leaves4,
                 BOPCBlocks.appleLeaves,
-                BOPCBlocks.persimmonLeaves
+                BOPCBlocks.persimmonLeaves,
+                BOPCBlocks.colorizedSaplings,
+                BOPCBlocks.flesh,
+                BOPCBlocks.treeMoss,
+                BOPCBlocks.flowerVine,
+                BOPCBlocks.wisteria,
+                BOPCBlocks.ivy,
+                BOPCItems.food
         ), 30);
     }
 
