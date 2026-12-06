@@ -7,7 +7,7 @@ import biomesoplenty.api.content.BOPCItems;
 import biomesoplenty.common.biome.decoration.OverworldBiomeFeatures;
 import com.vladmarica.bopIntegration.BOPIntegrationMod;
 import com.vladmarica.bopIntegration.Config;
-import com.vladmarica.bopIntegration.content.efr.BeeAffective;
+import com.vladmarica.bopIntegration.content.efr.ModernCompat;
 import com.vladmarica.bopIntegration.content.thaumcraft.ThaumcraftModCompat;
 import com.vladmarica.bopIntegration.content.block.BlockHoneyCauldron;
 import com.vladmarica.bopIntegration.content.event.EventHoneyMechanics;
@@ -161,8 +161,7 @@ public class CommonProxy {
     public void postInit(FMLPostInitializationEvent event) {
         // Et Futurum and the GTNH Requiem fork share the same bee plant API.
         if (Loader.isModLoaded("etfuturum")) {
-            BeeAffective.setBeeAffectedWith();
-            registerBopLeavesAsCompostable();
+            ModernCompat.init();
             logger.info("Registered BOP flowers as Et Futurum bee flowers and all BOP leaves as compostables");
         }
 
@@ -267,22 +266,7 @@ public class CommonProxy {
         logger.info("Applied Koru frequency multiplier x{} to {} BOP overworld biomes", multiplier, modified);
     }
 
-    /**
-     * Registers every BOP tree leaf block with Et Futurum's composter.
-     * The registry creates wildcard metadata entries, and 30 matches the vanilla leaf composting chance.
-     */
-    private static void registerBopLeavesAsCompostable() {
-        CompostingRegistry.registerCompostable(Arrays.asList(
-                BOPCBlocks.colorizedLeaves1,
-                BOPCBlocks.colorizedLeaves2,
-                BOPCBlocks.leaves1,
-                BOPCBlocks.leaves2,
-                BOPCBlocks.leaves3,
-                BOPCBlocks.leaves4,
-                BOPCBlocks.appleLeaves,
-                BOPCBlocks.persimmonLeaves
-        ), 30);
-    }
+
 
     private void cakeCleanup() {
         try {
